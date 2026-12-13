@@ -38,7 +38,7 @@ Total: **99,424** lines of code across **13** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,715 · **Forks**: 131 · **Open issues**: 30 · **Contributors**: 17
+- **Stars**: 2,716 · **Forks**: 130 · **Open issues**: 30 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **99,424** lines of code across **13** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 6 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -61,6 +61,23 @@ Total: **99,424** lines of code across **13** files in the top 5 languages.
 |-------|-----:|--------|
 | [bpftop-aarch64-unknown-linux-gnu](https://github.com/Netflix/bpftop/releases/download/v0.9.1/bpftop-aarch64-unknown-linux-gnu) | 2.6 MiB | `native/linux/arm64/glibc` |
 | [bpftop-x86_64-unknown-linux-gnu](https://github.com/Netflix/bpftop/releases/download/v0.9.1/bpftop-x86_64-unknown-linux-gnu) | 2.6 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **63** distros on [repology.org](https://repology.org/project/bpftop). **19** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.0.9.g5a67ec0` | ⚠️ outdated |
+| Debian 13 | `0.5.2.20.gc23a822` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.7.1.4.gd579e4e` | ⚠️ outdated |
+| Arch | `0.9.1` | ✅ latest |
+| Homebrew | `0.9.1` | ✅ latest |
+| Fedora rawhide | `0.9.1` | ✅ latest |
+| Nix unstable | `0.9.1` | ✅ latest |
+| Void | `0.9.1` | ✅ latest |
+| Alpine edge | `0.9.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.9.1` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +88,4 @@ Install metadata for bpftop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:12:38Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:14:10Z._
